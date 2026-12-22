@@ -14,11 +14,11 @@
     "Fixes from the round 14 review: Undo only removes what it added, the assistant offers rather than sends a brief when another name is in the line, Ship tells apart two apps with the same name, and a finished day keeps your goal in view."
   ],
   "mac": {
-    "version": "0.78.1",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.78.1/Slate.dmg",
+    "version": "0.94.2",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.94.2/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Ergo is no longer part of Slate: the assistant stops looking for your plan in Ergo, and nothing in Slate reads or changes Ergo's files."
+      "Lists and notes now ease back when you scroll past either end. Turn on Reduce Motion to keep them still at the edges."
     ]
   }
 }
