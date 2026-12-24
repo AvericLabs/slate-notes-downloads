@@ -4,13 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.95.0",
+  "version": "0.95.1",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.95.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.95.1/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
+    "Skip now sits below the window buttons on the sign-in screen. The Add button on the canvas stays clear of the window controls at smaller sizes.",
     "Slate and Slate Notes have a new light theme and a warmer dark theme. Search your notes or filter them by folder.",
     "Add a project and a time estimate when you plan a task.",
     "Switch between Canvas, Grid and List in Work. Select an item to find it on the canvas, or open a roadmap to check off milestones."
