@@ -14,11 +14,13 @@
     "Lists and notes now ease back when you scroll past either end. Turn on Reduce Motion to keep them still at the edges."
   ],
   "mac": {
-    "version": "0.94.2",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.94.2/Slate.dmg",
+    "version": "0.95.0",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.95.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Lists and notes now ease back when you scroll past either end. Turn on Reduce Motion to keep them still at the edges."
+      "Slate and Slate Notes have a new light theme and a warmer dark theme. Search your notes or filter them by folder.",
+      "Add a project and a time estimate when you plan a task.",
+      "Switch between Canvas, Grid and List in Work. Select an item to find it on the canvas, or open a roadmap to check off milestones."
     ]
   }
 }
