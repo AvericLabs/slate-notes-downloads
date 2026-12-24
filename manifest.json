@@ -15,12 +15,12 @@
     "Headings and blank lines keep lists separate. Subtasks move with their parent. Undo restores the tick and the order together."
   ],
   "mac": {
-    "version": "0.95.2",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.95.2/Slate.dmg",
+    "version": "0.96.0",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.96.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Tick a task in Slate or Slate Notes and it moves below the open tasks in that checklist. Untick it to bring it back up.",
-      "Headings and blank lines keep lists separate. Subtasks move with their parent. Undo restores the tick and the order together."
+      "Today shows the next open step in each Work checklist. Tick it in Slate or Slate Notes and both views update.",
+      "Today also picks up roadmap steps, release checks and upcoming company deadlines. The daily assistant checks recent project notes for new work."
     ]
   }
 }
