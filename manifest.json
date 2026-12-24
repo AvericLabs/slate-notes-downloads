@@ -16,13 +16,12 @@
     "Watch outs now consider your availability, deadlines and results."
   ],
   "mac": {
-    "version": "0.97.0",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.97.0/Slate.dmg",
+    "version": "0.97.1",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.97.1/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Trends now has its own tab in Today. Follow topics, compare dated reports and see experiments for your apps alongside their Ship figures.",
-      "Queue an idea for later, save it to Notes or start a two-step roadmap. Refreshing trends leaves your plan alone.",
-      "Watch outs now consider your availability, deadlines and results."
+      "Right-click a sidebar shortcut to choose an image or restore its automatic icon. You can also choose an image in Settings when you add a shortcut. Images stay on this device.",
+      "Trends now reads the conversation ID directly from T3 Code so research can continue after a tool request."
     ]
   }
 }
