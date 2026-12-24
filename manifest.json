@@ -15,12 +15,11 @@
     "Today also picks up roadmap steps, release checks and upcoming company deadlines. The daily assistant checks recent project notes for new work."
   ],
   "mac": {
-    "version": "0.96.0",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.96.0/Slate.dmg",
+    "version": "0.96.1",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.96.1/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Today shows the next open step in each Work checklist. Tick it in Slate or Slate Notes and both views update.",
-      "Today also picks up roadmap steps, release checks and upcoming company deadlines. The daily assistant checks recent project notes for new work."
+      "Trends shows the date each source covers alongside its report name. If the period is unknown, Slate labels the publication or update date when available."
     ]
   }
 }
