@@ -4,15 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.96.0",
+  "version": "0.96.1",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.96.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.96.1/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Today shows the next open step in each Work checklist. Tick it in Slate or Slate Notes and both views update.",
-    "Today also picks up roadmap steps, release checks and upcoming company deadlines. The daily assistant checks recent project notes for new work."
+    "Trends shows the date each source covers alongside its report name. If the period is unknown, Slate labels the publication or update date when available."
   ],
   "mac": {
     "version": "0.96.1",
