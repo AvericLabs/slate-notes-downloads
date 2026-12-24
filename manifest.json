@@ -14,11 +14,13 @@
     "Trends shows the date each source covers alongside its report name. If the period is unknown, Slate labels the publication or update date when available."
   ],
   "mac": {
-    "version": "0.96.1",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.96.1/Slate.dmg",
+    "version": "0.97.0",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.97.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Trends shows the date each source covers alongside its report name. If the period is unknown, Slate labels the publication or update date when available."
+      "Trends now has its own tab in Today. Follow topics, compare dated reports and see experiments for your apps alongside their Ship figures.",
+      "Queue an idea for later, save it to Notes or start a two-step roadmap. Refreshing trends leaves your plan alone.",
+      "Watch outs now consider your availability, deadlines and results."
     ]
   }
 }
