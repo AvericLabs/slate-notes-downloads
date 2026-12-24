@@ -4,14 +4,16 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.96.1",
+  "version": "0.97.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.96.1/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.97.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Trends shows the date each source covers alongside its report name. If the period is unknown, Slate labels the publication or update date when available."
+    "Trends now has its own tab in Today. Follow topics, compare dated reports and see experiments for your apps alongside their Ship figures.",
+    "Queue an idea for later, save it to Notes or start a two-step roadmap. Refreshing trends leaves your plan alone.",
+    "Watch outs now consider your availability, deadlines and results."
   ],
   "mac": {
     "version": "0.97.0",
