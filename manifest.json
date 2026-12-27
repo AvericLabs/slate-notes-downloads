@@ -4,15 +4,15 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.97.1",
+  "version": "0.98.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.97.1/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.98.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Right-click a sidebar shortcut to choose an image or restore its automatic icon. You can also choose an image in Settings when you add a shortcut. Images stay on this device.",
-    "Trends now reads the conversation ID directly from T3 Code so research can continue after a tool request."
+    "Insights now shows averic.app's page views: how many, which pages and where they came from.",
+    "The Each app table on Insights shows your apps again."
   ],
   "mac": {
     "version": "0.97.1",
