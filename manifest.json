@@ -14,11 +14,11 @@
     "Money's Blur charts setting now hides the tables on Spend and Income too."
   ],
   "mac": {
-    "version": "0.98.2",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.98.2/Slate.dmg",
+    "version": "0.98.3",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.98.3/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Money's Blur charts setting now hides what the assistant found on Insights too. The button that shows it all again sits at the top of the page."
+      "Money's Blur charts setting now hides the tables on Spend and Income too."
     ]
   }
 }
