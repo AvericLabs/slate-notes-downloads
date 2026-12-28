@@ -14,11 +14,11 @@
     "With Hide money on, renewal reminders leave out the price."
   ],
   "mac": {
-    "version": "0.98.6",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.98.6/Slate.dmg",
+    "version": "0.98.7",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.98.7/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Your App Store income and goals in pounds on Ship and Trends now hide behind the same check as Money. The setting is called Hide money."
+      "With Hide money on, renewal reminders leave out the price."
     ]
   }
 }
