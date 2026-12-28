@@ -14,11 +14,11 @@
     "Money's Blur charts setting now hides the monthly costs on Today too. In a small window the costs open in one clean box."
   ],
   "mac": {
-    "version": "0.98.4",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.98.4/Slate.dmg",
+    "version": "0.98.5",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.98.5/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Money's Blur charts setting now hides the Accounts page too, and on Spend the overdue payments and the next nine weeks."
+      "Money's Blur charts setting now hides the monthly costs on Today too. In a small window the costs open in one clean box."
     ]
   }
 }
