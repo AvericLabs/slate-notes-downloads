@@ -14,11 +14,11 @@
     "Your App Store income and goals in pounds on Ship and Trends now hide behind the same check as Money. The setting is called Hide money."
   ],
   "mac": {
-    "version": "0.98.5",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.98.5/Slate.dmg",
+    "version": "0.98.6",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.98.6/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Money's Blur charts setting now hides the monthly costs on Today too. In a small window the costs open in one clean box."
+      "Your App Store income and goals in pounds on Ship and Trends now hide behind the same check as Money. The setting is called Hide money."
     ]
   }
 }
