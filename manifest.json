@@ -15,14 +15,12 @@
     "On a Mac, the line follows the Dock smoothly, at the full speed of the screen."
   ],
   "mac": {
-    "version": "0.101.1",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.1/Slate.dmg",
+    "version": "0.101.3",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.3/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Slate Notes' notch is now a small handwritten line, and on a Mac it rides up when the Dock slides out.",
-      "Slate Notes can open by itself when your computer starts, with just the line showing. It is off until you turn it on in the ... menu.",
-      "A Home button beside the theme button shows all your notes and keeps your tabs open.",
-      "Slate and Slate Notes no longer open to a blank window when the network is slow to answer."
+      "Rest the pointer on Slate Notes' handwritten line and the ink now runs into the buttons, with each icon drawn by the pen.",
+      "On a Mac, the line follows the Dock smoothly, at the full speed of the screen."
     ]
   }
 }
