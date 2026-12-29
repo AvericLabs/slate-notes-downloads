@@ -4,16 +4,16 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.99.0",
+  "version": "0.100.2",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.99.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.100.2/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Settings has a new Appearance page. Pick Dusk, Dawn or your own colour for light and for dark.",
-    "Choose a framed or straight window, a fade or plain sidebar, and how wide the sidebar is.",
-    "Slate Notes wears the same colours. Slate looks the same until you change something."
+    "Slate Notes has a notch: a tiny pill at the bottom of the screen, over every app. Rest on it to open your last note, start a new one or pick a recent one.",
+    "Closing Slate Notes' window keeps the notch ready. Quit Slate Notes to end both, or turn the notch off in the ... menu.",
+    "Slate Notes has its folder tabs back, and the page fills the window."
   ],
   "mac": {
     "version": "0.99.0",
