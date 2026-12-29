@@ -4,14 +4,16 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.98.7",
+  "version": "0.98.8",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.98.7/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.98.8/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "With Hide money on, renewal reminders leave out the price."
+    "Insights in Money shows the page views of any website that PostHog counts.",
+    "The rise in MRR and subscribers no longer counts all of Stripe's as new.",
+    "Insights is reworded, and says Not read where Stripe gives no figure."
   ],
   "mac": {
     "version": "0.98.7",
