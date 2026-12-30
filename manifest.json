@@ -14,11 +14,11 @@
     "Slate Notes' handwritten line now stands in the middle of the screen. While Wispr Flow is open it moves to the bottom right corner, out of the way, and opens to the left."
   ],
   "mac": {
-    "version": "0.101.4",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.4/Slate.dmg",
+    "version": "0.101.5",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.5/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "On a Mac, Slate Notes' handwritten line no longer flickers to the top for a moment as it rides up with the Dock."
+      "Slate Notes' handwritten line now stands in the middle of the screen. While Wispr Flow is open it moves to the bottom right corner, out of the way, and opens to the left."
     ]
   }
 }
