@@ -15,12 +15,12 @@
     "Aria's chat can use Slate's tools through T3 Code again."
   ],
   "mac": {
-    "version": "0.101.7",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.7/Slate.dmg",
+    "version": "0.101.8",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.8/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "On Windows, Slate Notes' handwritten line no longer has a grey box around it when Windows is in its dark theme.",
-      "The list of recent notes keeps its soft shadow at both sides on Windows."
+      "The Ship page shows each app's crashes again. Sentry changed how crashes are read, and Slate now asks the new way.",
+      "Aria's chat can use Slate's tools through T3 Code again."
     ]
   }
 }
