@@ -15,12 +15,12 @@
     "The list of recent notes keeps its soft shadow at both sides on Windows."
   ],
   "mac": {
-    "version": "0.101.6",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.6/Slate.dmg",
+    "version": "0.101.7",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.7/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Slate Notes' handwritten line now stands in the middle of the screen. While Wispr Flow is open it moves to the bottom right corner, out of the way, and opens to the left.",
-      "On a Mac, Slate Notes now shows an update straight away. Its web engine could keep showing the version before for hours."
+      "On Windows, Slate Notes' handwritten line no longer has a grey box around it when Windows is in its dark theme.",
+      "The list of recent notes keeps its soft shadow at both sides on Windows."
     ]
   }
 }
