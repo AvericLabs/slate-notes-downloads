@@ -14,12 +14,11 @@
     "On Windows, you can resize the window from its whole top edge and both top corners again, including over the buttons."
   ],
   "mac": {
-    "version": "0.101.8",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.8/Slate.dmg",
+    "version": "0.101.9",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.9/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "The Ship page shows each app's crashes again. Sentry changed how crashes are read, and Slate now asks the new way.",
-      "Aria's chat can use Slate's tools through T3 Code again."
+      "On Windows, you can resize the window from its whole top edge and both top corners again, including over the buttons."
     ]
   }
 }
