@@ -17,11 +17,14 @@
     "Click the folder under a note's name to move the note to another folder."
   ],
   "mac": {
-    "version": "0.101.9",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.9/Slate.dmg",
+    "version": "0.101.10",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.10/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "On Windows, you can resize the window from its whole top edge and both top corners again, including over the buttons."
+      "Slate Notes is flat now, with one plain colour behind its title and tabs. The open tab stands out in light and dark.",
+      "Search and New note share one row at the top of Slate Notes, so your notes start higher up.",
+      "Your folders are buttons under the search box. Click one to see only its notes, and a new note goes in that folder.",
+      "Click the folder under a note's name to move the note to another folder."
     ]
   }
 }
