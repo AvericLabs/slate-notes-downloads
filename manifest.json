@@ -15,13 +15,12 @@
     "The Scribble writes itself again when you close Slate Notes' window, and runs back out when you quit or hide it."
   ],
   "mac": {
-    "version": "0.103.0",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.103.0/Slate.dmg",
+    "version": "0.103.1",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.103.1/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Today in Minimal keeps the current task beside Up next, Set aside and Completed on wide windows.",
-      "Hide money now blurs all five Money pages together and hides Spend results in search.",
-      "Ship groups apps by release status. Select an app to see its build, next step and crash reports."
+      "Fixed: on a Mac, Slate Notes froze if you closed its window and then clicked its Dock icon.",
+      "The Scribble writes itself again when you close Slate Notes' window, and runs back out when you quit or hide it."
     ]
   }
 }
