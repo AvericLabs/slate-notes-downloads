@@ -17,14 +17,14 @@
     "Change or delete a scribble in the History tab and the box follows."
   ],
   "mac": {
-    "version": "0.101.18",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.18/Slate.dmg",
+    "version": "0.101.19",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.19/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Slate Notes has a History tab. Press the clock at the left of your tabs to see everything you typed in the Scribble, in full, with a box for each day.",
-      "Search it, click the words to change them, copy a row, put it in a note or delete it. Undo in the bar brings a deleted one back.",
-      "Tick a few rows to turn them into one new note, put them in a note you have, or copy them together.",
-      "A scribble put in a note says which note, and a click opens it. The history stays on this computer until you delete it."
+      "The Scribble's box now goes away by itself, as soon as your pointer leaves it or about four seconds after you stop typing. If your pointer slips off mid-sentence, it waits until you pause.",
+      "Everything you type in it is in the history straight away, while the box is still open.",
+      "Rest on the line and your words come back. After ten minutes they are only in the history, and the next thing you type starts a new scribble.",
+      "Change or delete a scribble in the History tab and the box follows."
     ]
   }
 }
