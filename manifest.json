@@ -15,13 +15,12 @@
     "This works in Slate and in Slate Notes. It stays still if your computer is set to reduce motion."
   ],
   "mac": {
-    "version": "0.101.11",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.11/Slate.dmg",
+    "version": "0.101.12",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.12/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Insights no longer shows Stripe as an app. What you sell on the web appears as \"Sold on the web\".",
-      "The assistant on Ship sorts your apps into waiting on you, waiting on Apple and nothing to do.",
-      "It also says when Sentry could not read an app's crashes, instead of saying \"Not linked\" under every app."
+      "Tick a box in a note and it now glides down to the other ticked ones, and the rows below close up behind it. Untick it and it glides back up.",
+      "This works in Slate and in Slate Notes. It stays still if your computer is set to reduce motion."
     ]
   }
 }
