@@ -4,15 +4,16 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.101.12",
+  "version": "0.101.13",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.101.12/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.101.13/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Tick a box in a note and it now glides down to the other ticked ones, and the rows below close up behind it. Untick it and it glides back up.",
-    "This works in Slate and in Slate Notes. It stays still if your computer is set to reduce motion."
+    "Insights lists every app you have, with how many people opened it.",
+    "Desktop apps are counted by PostHog. iPhone apps are counted by Apple, in their busiest week of the range.",
+    "Apple only counts people who share analytics, and only once five do."
   ],
   "mac": {
     "version": "0.101.13",
