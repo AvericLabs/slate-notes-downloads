@@ -4,16 +4,17 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.101.13",
+  "version": "0.101.14",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.101.13/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.101.14/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Insights lists every app you have, with how many people opened it.",
-    "Desktop apps are counted by PostHog. iPhone apps are counted by Apple, in their busiest week of the range.",
-    "Apple only counts people who share analytics, and only once five do."
+    "Notes are quieter. An empty note says \"Type anything\" in faint italics, and the description at the top of a note no longer has a light bulb.",
+    "Press Enter in a note's title to move down to the first line.",
+    "The buttons for adding an icon or a cover are gone.",
+    "In Slate Notes the word count and the saved time line up with your text, and the tab bar is closer in colour to the page in light and dark mode."
   ],
   "mac": {
     "version": "0.101.13",
