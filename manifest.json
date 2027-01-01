@@ -15,12 +15,13 @@
     "This works in Slate and in Slate Notes. It stays still if your computer is set to reduce motion."
   ],
   "mac": {
-    "version": "0.101.12",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.12/Slate.dmg",
+    "version": "0.101.13",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.13/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Tick a box in a note and it now glides down to the other ticked ones, and the rows below close up behind it. Untick it and it glides back up.",
-      "This works in Slate and in Slate Notes. It stays still if your computer is set to reduce motion."
+      "Insights lists every app you have, with how many people opened it.",
+      "Desktop apps are counted by PostHog. iPhone apps are counted by Apple, in their busiest week of the range.",
+      "Apple only counts people who share analytics, and only once five do."
     ]
   }
 }
