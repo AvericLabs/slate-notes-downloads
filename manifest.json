@@ -14,15 +14,19 @@
     "The line in Slate Notes has a name now: the Scribble. Rest the pointer on it and start typing, and a small box opens and keeps what you type on screen, above every other window.",
     "Copy the words with one click, drop them into your latest note without opening it, or pick another note from the arrow.",
     "The box stays until you collapse it. Your words are kept in the Scribble's history, behind the new clock button, on this computer only. Copy an old one or remove it from there.",
-    "Press \u2325\u2318N on a Mac, or Ctrl Alt N on Windows, to open the box from any app. This works while Slate Notes is running and replaces the old shortcut to your Inbox note.",
+    "Press ⌥⌘N on a Mac, or Ctrl Alt N on Windows, to open the box from any app. This works while Slate Notes is running and replaces the old shortcut to your Inbox note.",
     "You can turn the Scribble off from its own menu or from Slate Notes."
   ],
   "mac": {
-    "version": "0.101.15",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.15/Slate.dmg",
+    "version": "0.101.17",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.17/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "The file details for Slate and Slate Notes now show the year Averic built each version."
+      "The line in Slate Notes has a name now: the Scribble. Rest the pointer on it and start typing, and a small box opens and keeps what you type on screen, above every other window.",
+      "Copy the words with one click, drop them into your latest note without opening it, or pick another note from the arrow.",
+      "The box stays until you collapse it. Your words are kept in the Scribble's history, behind the new clock button, on this computer only. Copy an old one or remove it from there.",
+      "Press ⌥⌘N on a Mac, or Ctrl Alt N on Windows, to open the box from any app. This works while Slate Notes is running and replaces the old shortcut to your Inbox note.",
+      "You can turn the Scribble off from its own menu or from Slate Notes."
     ]
   }
 }
