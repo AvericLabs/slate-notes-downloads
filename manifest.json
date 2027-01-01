@@ -4,14 +4,18 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.101.15",
+  "version": "0.101.17",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.101.15/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.101.17/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "The file details for Slate and Slate Notes now show the year Averic built each version."
+    "The line in Slate Notes has a name now: the Scribble. Rest the pointer on it and start typing, and a small box opens and keeps what you type on screen, above every other window.",
+    "Copy the words with one click, drop them into your latest note without opening it, or pick another note from the arrow.",
+    "The box stays until you collapse it. Your words are kept in the Scribble's history, behind the new clock button, on this computer only. Copy an old one or remove it from there.",
+    "Press \u2325\u2318N on a Mac, or Ctrl Alt N on Windows, to open the box from any app. This works while Slate Notes is running and replaces the old shortcut to your Inbox note.",
+    "You can turn the Scribble off from its own menu or from Slate Notes."
   ],
   "mac": {
     "version": "0.101.15",
