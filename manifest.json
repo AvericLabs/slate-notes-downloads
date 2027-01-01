@@ -17,14 +17,11 @@
     "In Slate Notes the word count and the saved time line up with your text, and the tab bar is closer in colour to the page in light and dark mode."
   ],
   "mac": {
-    "version": "0.101.14",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.14/Slate.dmg",
+    "version": "0.101.15",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.15/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Notes are quieter. An empty note says \"Type anything\" in faint italics, and the description at the top of a note no longer has a light bulb.",
-      "Press Enter in a note's title to move down to the first line.",
-      "The buttons for adding an icon or a cover are gone.",
-      "In Slate Notes the word count and the saved time line up with your text, and the tab bar is closer in colour to the page in light and dark mode."
+      "The file details for Slate and Slate Notes now show the year Averic built each version."
     ]
   }
 }
