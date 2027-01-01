@@ -14,14 +14,11 @@
     "The Scribble writes itself each time you open Slate Notes, once the window is up. That includes opening it again after you closed its window."
   ],
   "mac": {
-    "version": "0.102.0",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.102.0/Slate.dmg",
+    "version": "0.102.1",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.102.1/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Minimal is now the default layout. Choose Standard or Focus in Settings, General.",
-      "Notes and Money open as tabs. Today lets you mark work done, put it aside or delete a task after confirmation.",
-      "Money puts each app above the charts. Choose Show all metrics for trial conversion, churn and refunds.",
-      "Long pages and task lists stay visible as you scroll."
+      "The Scribble writes itself each time you open Slate Notes, once the window is up. That includes opening it again after you closed its window."
     ]
   }
 }
