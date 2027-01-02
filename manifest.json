@@ -4,14 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.105.0",
+  "version": "0.106.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.105.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.106.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Slate no longer signs you out on its own. Two parts of Slate could renew your sign-in at the same moment, and the server then ended it. They now share one."
+    "The top tabs now rise one after another when you leave Today, and come back down when you return. In Notes, your notes sit under their folders, with a button for each folder. Folders that fit in the window open at the top, and the rest stay folded until you press them. Mark done now ticks the task you pressed, even if Today is read again while you press it. In Slate Notes, the tabs come back as soon as the mouse reaches them."
   ],
   "mac": {
     "version": "0.106.0",
