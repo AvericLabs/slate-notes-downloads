@@ -4,14 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.106.0",
+  "version": "0.107.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.106.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.107.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "The top tabs now rise one after another when you leave Today, and come back down when you return. In Notes, your notes sit under their folders, with a button for each folder. Folders that fit in the window open at the top, and the rest stay folded until you press them. Mark done now ticks the task you pressed, even if Today is read again while you press it. In Slate Notes, the tabs come back as soon as the mouse reaches them."
+    "Spend is now one monthly figure and one list: Overdue, Coming up, Later and Paid. It fits the window, and a press opens or folds each part. Mark one payment paid, or all of them, from the list. Pages fade out as they scroll up under the tabs. Slate does less work while it sits open. Refresh company logos is now in Settings, General. Income's Delete no longer prints over the amount. A long note no longer goes blank when you scroll it."
   ],
   "mac": {
     "version": "0.107.0",
