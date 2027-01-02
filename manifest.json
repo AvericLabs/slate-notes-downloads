@@ -14,11 +14,11 @@
     "A long note no longer goes blank when you scroll it."
   ],
   "mac": {
-    "version": "0.107.0",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.107.0/Slate.dmg",
+    "version": "0.108.0",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.108.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "A long note no longer goes blank when you scroll it."
+      "On the Mac, deleting a note no longer sends the list back to the top."
     ]
   }
 }
