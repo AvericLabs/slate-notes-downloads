@@ -14,11 +14,11 @@
     "The top tabs now rise one after another when you leave Today, and come back down when you return. In Notes, your notes sit under their folders, with a button for each folder. Folders that fit in the window open at the top, and the rest stay folded until you press them. Mark done now ticks the task you pressed, even if Today is read again while you press it. In Slate Notes, the tabs come back as soon as the mouse reaches them."
   ],
   "mac": {
-    "version": "0.106.0",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.106.0/Slate.dmg",
+    "version": "0.107.0",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.107.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "The top tabs now rise one after another when you leave Today, and come back down when you return. In Notes, your notes sit under their folders, with a button for each folder. Folders that fit in the window open at the top, and the rest stay folded until you press them. Mark done now ticks the task you pressed, even if Today is read again while you press it. In Slate Notes, the tabs come back as soon as the mouse reaches them."
+      "A long note no longer goes blank when you scroll it."
     ]
   }
 }
