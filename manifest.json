@@ -4,14 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.103.3",
+  "version": "0.104.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.103.3/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.104.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Slate's Lungo button now says Lock in and End session, the same words Lungo uses."
+    "Sprint is new in Work. Set a goal, an end date and the tasks that get you there, then press Lock in: your Lungo session starts and the window clears to the time and the task, in the middle of the screen. Your lock ins are counted from Lungo, and a task such as Mize live on the App Store ticks itself when it happens. What you have left on Today no longer runs into the count beside it."
   ],
   "mac": {
     "version": "0.104.0",
