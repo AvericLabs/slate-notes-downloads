@@ -4,15 +4,15 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.103.1",
+  "version": "0.103.2",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.103.1/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-notes-downloads/releases/download/v0.103.2/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Fixed: on a Mac, Slate Notes froze if you closed its window and then clicked its Dock icon.",
-    "The Scribble writes itself again when you close Slate Notes' window, and runs back out when you quit or hide it."
+    "Slate and Slate Notes now check that every update really came from Averic before it installs.",
+    "An update that fails the check is refused and nothing is changed."
   ],
   "mac": {
     "version": "0.103.1",
