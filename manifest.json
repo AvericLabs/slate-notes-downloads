@@ -15,12 +15,11 @@
     "An update that fails the check is refused and nothing is changed."
   ],
   "mac": {
-    "version": "0.103.2",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.103.2/Slate.dmg",
+    "version": "0.103.3",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.103.3/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Slate and Slate Notes now check that every update really came from Averic before it installs.",
-      "An update that fails the check is refused and nothing is changed."
+      "Slate's Lungo button now says Lock in and End session, the same words Lungo uses."
     ]
   }
 }
