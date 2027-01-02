@@ -14,11 +14,11 @@
     "Slate's Lungo button now says Lock in and End session, the same words Lungo uses."
   ],
   "mac": {
-    "version": "0.103.3",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.103.3/Slate.dmg",
+    "version": "0.104.0",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.104.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Slate's Lungo button now says Lock in and End session, the same words Lungo uses."
+      "Sprint is new in Work. Set a goal, an end date and the tasks that get you there, then press Lock in: your Lungo session starts and the window clears to the time and the task, in the middle of the screen. Your lock ins are counted from Lungo, and a task such as Mize live on the App Store ticks itself when it happens. What you have left on Today no longer runs into the count beside it."
     ]
   }
 }
